@@ -12,7 +12,7 @@ ARG XX_VERSION=1.10.0
 # renovate: datasource=github-releases depName=NiklasRosenstein/pbzx
 ARG PBZX_VERSION=v1.1.0
 # renovate: datasource=git-refs depName=tpoechtrager/osxcross ref=master
-ARG OSX_CROSS_COMMIT=8d457942c0237df988eb191c1c88546ad09e2696
+ARG OSX_CROSS_COMMIT=4c10d140fc2a716371cc3e74ad7b1390fc28be0b
 
 ARG OSX_SDK_VERSION=26.5
 ARG OSX_SDK_SHA256=5f044578cd78a3a9b9c965a42d56bad609ee5d252e1d4e6aa7c42fc3f35fee7b
