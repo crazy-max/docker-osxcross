@@ -6,7 +6,7 @@ ARG UBUNTU_VERSION=26.04
 # renovate: datasource=docker depName=debian versioning=debian
 ARG DEBIAN_VERSION=trixie
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION=1.10.0
 # renovate: datasource=github-releases depName=NiklasRosenstein/pbzx
